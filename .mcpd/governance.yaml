@@ -1,0 +1,9 @@
+version: v1
+tenant_id: tenant_user_clgtm
+service_id: svc_authprobe
+environment: prod
+tools:
+  - name: authprobe
+    tags:
+      - read
+      - write

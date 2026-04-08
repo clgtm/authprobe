@@ -1,0 +1,9 @@
+{
+  "entry_point": "src/index.ts",
+  "environment": "prod",
+  "health_check_path": "/health",
+  "name": "authprobe",
+  "repository": "clgtm/authprobe",
+  "runtime": "typescript",
+  "service_id": "svc_authprobe"
+}
